@@ -41,9 +41,9 @@ console.log(join(dir, 'post.md'));
 async function lastPostDate() {
 	if (!existsSync('posts')) return undefined;
 	const found = [];
-	for (const year of await readdir('posts')) {
-		if (!existsSync(join('posts', year))) continue;
-		for (const name of await readdir(join('posts', year))) {
+	for (const year of await readdir('posts', { withFileTypes: true })) {
+		if (!year.isDirectory()) continue;
+		for (const name of await readdir(join('posts', year.name))) {
 			const match = name.match(/^(\d{4}-\d{2}-\d{2})-latest-updates$/);
 			if (match) found.push(match[1]);
 		}
