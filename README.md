@@ -94,7 +94,7 @@ Picks what goes out, in a terminal: it lists every folder in `drafts/` that is n
 
 ## Update posts
 
-"Latest updates" is a recurring post of text only, set like the app's What's new page: a heading with the day, each game a list item with its entries beneath, the whole width. Every post has the same headline, `Latest updates`, and its QR code and link go to What's new. A post covers every day since the last one, one slide per day and at most four.
+"Latest updates" is a recurring post of text only, set like the app's What's new page: a heading with the day, each game a list item with its entries beneath, the whole width. Every post has the same headline, `Latest updates`, and its QR code and link go to What's new. A post covers every day since the last one, a slide per day, with short days sharing a slide so none is left half empty; at most four.
 
 ```sh
 npm run updates

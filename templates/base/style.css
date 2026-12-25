@@ -139,6 +139,12 @@ body {
   margin-top: 36px;
 }
 
+/* A second day on the same slide stands apart from the list of the day before. */
+.post-text ul + h2,
+.post-side ul + h2 {
+  margin-top: 48px;
+}
+
 .post-text ul,
 .post-side ul {
   padding-left: 40px;
